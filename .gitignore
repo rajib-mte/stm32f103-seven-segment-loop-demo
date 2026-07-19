@@ -1,0 +1,71 @@
+# ==============================
+# STM32CubeMX + Keil MDK Project
+# ==============================
+
+# Build output
+Objects/
+Listings/
+Debug/
+Release/
+Output/
+
+# Keil temporary files
+*.axf
+*.bin
+*.hex
+*.map
+*.lst
+*.o
+*.d
+*.crf
+*.dep
+
+# Keil project user files
+*.uvguix.*
+*.uvoptx
+*.bak
+*.tmp
+
+# Flash download logs
+JLinkLog.txt
+JLinkSettings.ini
+
+# Event Recorder
+EventRecorderStub.scvd
+
+# CMSIS-Pack cache
+*.pack
+
+# Compiler generated
+*.i
+*.s
+*.su
+
+# Backup files
+*~
+*.orig
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# VS Code
+.vscode/
+
+# Eclipse (if ever opened)
+.project
+.cproject
+.settings/
+
+# CMake (if generated)
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+Makefile
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Logs
+*.log
